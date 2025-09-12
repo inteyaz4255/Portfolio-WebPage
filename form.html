@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 id="title">freeCodeCamp Survey Form</h1>
+      <p>Thank you for taking the time to help us improve the platform</p>
+    </header>
+    <main>
+      <form id="survey-form">
+      <fieldset>
+        <legend>Your Information</legend>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required size="20" min="10" max="20" >
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your Email" size="20" min="10" max="20" required >
+        <label for="age">Age(Optional)</label>
+        <input type="numeric" id="age" name="age" placeholder="Age" min="2" max="3" >
+      </fieldset>
+
+      <fieldset>
+        <legend>About your Role</legend>
+        <select>
+          <option value="role">Select current Role</option>
+          <option value="developer">Developer</option>
+          <option value="machine learning">Machine Learning</option>
+          <option value="data structure">Data Structure</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Refer To a Friend<legend>
+          <input type="radio" id="definitely" name="definitely">
+          <label id="definitely">Definitely</label>
+
+           <input type="radio" id="maybe" name="maybe" value="maybe">
+          <label id="maybe">Maybe</label>
+
+           <input type="radio" id="not-sure" name="not-sure">
+          <label id="not-sure">Not sure</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Favourite Feature</legend>
+        <select>
+          <option value="javascript">JavaScript<option>
+            <option value="Data Structure">Data Structure</option>
+        </select>
+      </fieldset>
+
+      <p>What would you like to see improved?(Check all that apply)</p>
+      <input type="checkbox" id="front-end" name="front-end" value="front-end">
+      <label for="front-end">Front-end Projects</label>
+
+       <input type="checkbox" id="Back-end" name="Back-end" value="Back-end">
+      <label for="Back-end">Front-end Projects</label>
+
+      <p>Any comments or suggestions</p>
+      <textarea rows="10" cols="30" placeholder="Enter your Message"></textarea>
+      <button type="submit">Submit</button>
+
+
+    </main>
+    </form>
+  </body>
+</html>
